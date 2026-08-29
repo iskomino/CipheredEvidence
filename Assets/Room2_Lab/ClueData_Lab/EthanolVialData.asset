@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99ad8cde5d51be2438e7d37ca4626509, type: 3}
+  m_Name: EthanolVialData
+  m_EditorClassIdentifier: Assembly-CSharp::CipheredEvidence.Investigation.ClueData
+  clueId: 
+  title: 'EVIDENCE: ETHANOL VIAL'
+  description: 'A small vial of Ethanol with number 3 on the label.
+
+'
+  observations:
+  - "Label reads: Ethanol \u2014 Code digit: 3"
+  - THIRD chemical in the sequence
+  isPlanted: 0
+  realResultText: LIKELY AUTHENTIC
+  plantedResultText: LIKELY PLANTED
+  icon: {fileID: 0}
+  aiAnalysisText: "Ethanol completes the sequence. A(1) \u2192 M(9) \u2192 E(3) =
+    code 193. This was meant to be found."
+  aiThinkingTime: 2.5

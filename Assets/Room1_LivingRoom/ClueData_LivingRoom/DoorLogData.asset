@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99ad8cde5d51be2438e7d37ca4626509, type: 3}
+  m_Name: DoorLogData
+  m_EditorClassIdentifier: Assembly-CSharp::CipheredEvidence.Investigation.ClueData
+  clueId: 
+  title: 'EVIDENCE: DOOR ACCESS LOG'
+  description: Digital access log from the entrance door.
+  observations:
+  - Last successful exit recorded at 20:00:14.
+  - This matches the minute the clock stopped.
+  - Someone left the house exactly when the clock stopped.
+  isPlanted: 0
+  realResultText: LIKELY AUTHENTIC
+  plantedResultText: LIKELY PLANTED
+  icon: {fileID: 0}
+  aiAnalysisText: "Log timestamps are authentic. Cross-referencing with clock data
+    confirms someone exited at exactly 20:05 \u2014 5 minutes after official time
+    of death."
+  aiThinkingTime: 2.5

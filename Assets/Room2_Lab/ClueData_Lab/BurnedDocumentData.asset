@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99ad8cde5d51be2438e7d37ca4626509, type: 3}
+  m_Name: BurnedDocumentData
+  m_EditorClassIdentifier: Assembly-CSharp::CipheredEvidence.Investigation.ClueData
+  clueId: 
+  title: 'EVIDENCE: BURNED DOCUMENT'
+  description: A partially burned document found in the sink.
+  observations:
+  - Appears to contain financial records
+  - Deliberately destroyed to hide evidence
+  - "But: original document is stored at the notary office \u2014 this is just a
+    draft"
+  isPlanted: 1
+  realResultText: LIKELY AUTHENTIC
+  plantedResultText: "LIKELY PLANTED \u2014 ORIGINAL EXISTS AT NOTARY"
+  icon: {fileID: 0}
+  aiAnalysisText: This document was burned to create suspicion. However the original
+    is safely stored elsewhere. Classic misdirection.
+  aiThinkingTime: 2.5

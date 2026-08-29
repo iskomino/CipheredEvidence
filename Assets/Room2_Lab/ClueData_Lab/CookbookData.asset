@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99ad8cde5d51be2438e7d37ca4626509, type: 3}
+  m_Name: CookbookData
+  m_EditorClassIdentifier: Assembly-CSharp::CipheredEvidence.Investigation.ClueData
+  clueId: 
+  title: 'EVIDENCE: COOKBOOK'
+  description: An old cookbook lying open on the lab table.
+  observations:
+  - "Recipe order: Acetone \u2192 Methane \u2192 Ethanol"
+  isPlanted: 0
+  realResultText: LIKELY AUTHENTIC
+  plantedResultText: LIKELY PLANTED
+  icon: {fileID: 0}
+  aiAnalysisText: "The cookbook was deliberately opened to this page. The ingredient
+    order spells out a chemical code \u2014 A(1), M(9), E(3). This is intentional."
+  aiThinkingTime: 2.5

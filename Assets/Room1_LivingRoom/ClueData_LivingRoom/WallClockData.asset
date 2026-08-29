@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99ad8cde5d51be2438e7d37ca4626509, type: 3}
+  m_Name: WallClockData
+  m_EditorClassIdentifier: Assembly-CSharp::CipheredEvidence.Investigation.ClueData
+  clueId: 
+  title: 'EVIDENCE: WALL CLOCK'
+  description: The clock stopped exactly at 20:00. A red repair label is attached.
+  observations:
+  - 'The label reads: ''Mechanism runs 5 minutes slow after every repair.'''
+  - True stop time should be 20:05.
+  - Door code digit = 5
+  isPlanted: 0
+  realResultText: LIKELY AUTHENTIC
+  plantedResultText: LIKELY PLANTED
+  icon: {fileID: 0}
+  aiAnalysisText: "Clock mechanism was manually stopped. The repair label is a decoy
+    \u2014 true stop time calculated at 20:05, not 20:00."
+  aiThinkingTime: 2.5

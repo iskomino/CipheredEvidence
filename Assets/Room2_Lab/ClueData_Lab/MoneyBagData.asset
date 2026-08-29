@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99ad8cde5d51be2438e7d37ca4626509, type: 3}
+  m_Name: MoneyBagData
+  m_EditorClassIdentifier: Assembly-CSharp::CipheredEvidence.Investigation.ClueData
+  clueId: 
+  title: 'EVIDENCE: BAG OF MONEY'
+  description: A bag containing large amounts of cash hidden under the table.
+  observations:
+  - Suggests financial motive
+  - 'But: the guest that evening was confirmed to be a woman'
+  - "Laila's alibi confirmed \u2014 this bag was planted"
+  isPlanted: 1
+  realResultText: LIKELY AUTHENTIC
+  plantedResultText: "LIKELY PLANTED \u2014 NO CLEAR OWNER"
+  icon: {fileID: 0}
+  aiAnalysisText: Cash has no fingerprints. Placed here to implicate someone falsely.
+    This is manufactured evidence.
+  aiThinkingTime: 2.5

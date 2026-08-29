@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99ad8cde5d51be2438e7d37ca4626509, type: 3}
+  m_Name: LetterL_Data
+  m_EditorClassIdentifier: Assembly-CSharp::CipheredEvidence.Investigation.ClueData
+  clueId: 
+  title: 'EVIDENCE: LOCKET'
+  description: A gold locket found on the nightstand.
+  observations:
+  - Letter L engraved on the back
+  - 'Inside: photo of Amelia and Victor'
+  - Suggests intimate relationship and personal access
+  isPlanted: 0
+  realResultText: LIKELY AUTHENTIC
+  plantedResultText: LIKELY PLANTED
+  icon: {fileID: 0}
+  aiAnalysisText: "Locket belongs to Amelia \u2014 DNA on clasp confirmed. She was
+    in this room. Letter: L"
+  aiThinkingTime: 2.5

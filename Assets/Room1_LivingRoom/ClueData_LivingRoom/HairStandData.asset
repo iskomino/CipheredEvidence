@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99ad8cde5d51be2438e7d37ca4626509, type: 3}
+  m_Name: HairStandData
+  m_EditorClassIdentifier: Assembly-CSharp::CipheredEvidence.Investigation.ClueData
+  clueId: 
+  title: 'EVIDENCE: WHITE HAIR STRAND'
+  description: Short white hair strands found on the couch corner.
+  observations:
+  - Matches the maid Laila's hair color and texture.
+  - 'But: Laila''s alibi places her at a village wedding last night, confirmed by
+    12 witnesses.'
+  - 'The hair is simply old residue. '
+  isPlanted: 1
+  realResultText: LIKELY AUTHENTIC
+  plantedResultText: "LIKELY PLANTED \u2014 OLD HAIR, ALIBI CONFIRMED"
+  icon: {fileID: 0}
+  aiAnalysisText: "Hair follicle DNA does not match victim. Age of strand: 3-7 days.
+    Planted evidence \u2014 owner has confirmed alibi."
+  aiThinkingTime: 2.5
